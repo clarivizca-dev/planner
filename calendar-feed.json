@@ -698,6 +698,132 @@
 "location": ""
 },
 {
+"id": "5eacc153705f",
+"date": "2027-01-11",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "682a331e34c1",
+"date": "2027-01-11",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "0408fa842bb1",
+"date": "2027-01-13",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "c37f056c65b9",
+"date": "2027-01-13",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "e6a00dcbdf5d",
+"date": "2027-01-14",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "e287799a6363",
+"date": "2027-01-14",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 1) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "d354dfb1eb40",
+"date": "2027-01-14",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "268d31d139e7",
+"date": "2027-01-15",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "1fd4b70e478d",
+"date": "2027-01-15",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a535ddbdbb45",
+"date": "2027-01-18",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "0fb25441b48f",
+"date": "2027-01-18",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "144ef059d156",
+"date": "2027-01-19",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "d54fb0b6face",
+"date": "2027-01-20",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "61d7be4f6b14",
+"date": "2027-01-20",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
 "id": "d2d2af2bae5e",
 "date": "2027-01-20",
 "start": "23:59",
@@ -723,7 +849,1276 @@
 "allDay": false,
 "title": "STEP 3: Learning about CVs",
 "location": ""
+},
+{
+"id": "54f565cdf949",
+"date": "2027-01-21",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f29f1492d7a3",
+"date": "2027-01-21",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 2) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "387e8b5e45dd",
+"date": "2027-01-21",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 4) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "644a063cf502",
+"date": "2027-01-22",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "9b57f3c67749",
+"date": "2027-01-22",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "ee477dbf0cf0",
+"date": "2027-01-25",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "cba86c1f25ef",
+"date": "2027-01-25",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "7a30bc191496",
+"date": "2027-01-25",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "4698e7e2255d",
+"date": "2027-01-26",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "335489bfc595",
+"date": "2027-01-27",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "c415ae7bbba3",
+"date": "2027-01-27",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 4) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "54a44039bab5",
+"date": "2027-01-27",
+"start": "11:00",
+"end": "12:20",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "bfb736426e65",
+"date": "2027-01-28",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 4) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "3c8129f5e736",
+"date": "2027-01-28",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 4) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "b1e488578d03",
+"date": "2027-01-28",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 6) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "8a3abe04158b",
+"date": "2027-01-29",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 4) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "96bd2c380326",
+"date": "2027-02-01",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "e8250c1a3bd1",
+"date": "2027-02-01",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 4) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "532bee0c6704",
+"date": "2027-02-01",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 7) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "01b2dd57e8c5",
+"date": "2027-02-02",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 6) Asynchronous",
+"location": ""
+},
+{
+"id": "714f3baa2ad4",
+"date": "2027-02-02",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "01502f548b28",
+"date": "2027-02-03",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 4) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "77e672d3a234",
+"date": "2027-02-03",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "e7bbe49f3e50",
+"date": "2027-02-04",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 6) Asynchronous",
+"location": ""
+},
+{
+"id": "5366eb947b89",
+"date": "2027-02-04",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "af5c1d01ac91",
+"date": "2027-02-04",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 7) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "95d58c381ae1",
+"date": "2027-02-04",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a7e30abbdeea",
+"date": "2027-02-05",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 6) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "5032257cce81",
+"date": "2027-02-05",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a2750fa2492e",
+"date": "2027-02-05",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 7) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f683e93ee762",
+"date": "2027-02-08",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "7a0f9e45b524",
+"date": "2027-02-08",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "01815a689ab6",
+"date": "2027-02-08",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 9) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "4ad695f50512",
+"date": "2027-02-09",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "a5e088d099e9",
+"date": "2027-02-10",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "edfb1e12af0c",
+"date": "2027-02-10",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "5cf8bd4f225c",
+"date": "2027-02-11",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 7) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "be432cdb2601",
+"date": "2027-02-11",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 9) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "b2a4c084af84",
+"date": "2027-02-11",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "00716f3afb51",
+"date": "2027-02-12",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "075d34df3731",
+"date": "2027-02-12",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 6) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "5e1b677b7aec",
+"date": "2027-02-12",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 9) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "b707311d0d8d",
+"date": "2027-02-15",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 10) Asynchronous",
+"location": ""
+},
+{
+"id": "7af8bac66140",
+"date": "2027-02-15",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 6) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "d686aa1c3e3c",
+"date": "2027-02-15",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "6aea102f88ba",
+"date": "2027-02-16",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "3f5d2970da78",
+"date": "2027-02-17",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 6) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "b5f840cb345c",
+"date": "2027-02-17",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "0aef3848be40",
+"date": "2027-02-18",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 9) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "75d78e474fa0",
+"date": "2027-02-18",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 11) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "04142b3785e5",
+"date": "2027-02-18",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "fc4ea3cf21ee",
+"date": "2027-02-19",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 7) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "023beac98085",
+"date": "2027-02-22",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "94019dd7bc20",
+"date": "2027-02-22",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 7) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "6c194628d230",
+"date": "2027-02-22",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 13) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "b13139a4aa98",
+"date": "2027-02-23",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "1276b89086f1",
+"date": "2027-02-24",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 8) Asynchronous",
+"location": ""
+},
+{
+"id": "3fd77a6ab7d9",
+"date": "2027-02-24",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 7) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "80c137ca4ce8",
+"date": "2027-02-24",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "907de7b7a2de",
+"date": "2027-02-25",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "4510383e55a8",
+"date": "2027-02-25",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 13) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "abc45e0bacd1",
+"date": "2027-02-25",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "87131f8cbbd4",
+"date": "2027-02-26",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 9) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "edf2bb087ad8",
+"date": "2027-02-26",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "b30b773df362",
+"date": "2027-03-01",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "d95759b71905",
+"date": "2027-03-01",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "c46c6b49b608",
+"date": "2027-03-01",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 15) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "64ae575e48a9",
+"date": "2027-03-02",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 13) Asynchronous",
+"location": ""
+},
+{
+"id": "c373c80d95ed",
+"date": "2027-03-02",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 15) Asynchronous",
+"location": ""
+},
+{
+"id": "ef66842cbe82",
+"date": "2027-03-02",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "88993e050548",
+"date": "2027-03-03",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "b6b82ef07d41",
+"date": "2027-03-03",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "78679dc819a3",
+"date": "2027-03-04",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "9765c8c91c37",
+"date": "2027-03-04",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 16) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "6a77b9c13bf0",
+"date": "2027-03-04",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 16) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "0e1192d79255",
+"date": "2027-03-05",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "91217f784a4c",
+"date": "2027-03-05",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "b623139f0f64",
+"date": "2027-03-05",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 15) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "15f408bb5870",
+"date": "2027-03-08",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 17) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "c01d28d633a3",
+"date": "2027-03-08",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 9) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "cbc803dec8c1",
+"date": "2027-03-08",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 17) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f63b7a77937e",
+"date": "2027-03-09",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 18) Asynchronous",
+"location": ""
+},
+{
+"id": "7fdf91aca2ab",
+"date": "2027-03-09",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "42b0cbcacee7",
+"date": "2027-03-10",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 9) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "6e13cf39eda6",
+"date": "2027-03-10",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 16) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "bb70970c69e0",
+"date": "2027-03-11",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 13) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a7b965d18659",
+"date": "2027-03-11",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 19) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "91a571670251",
+"date": "2027-03-11",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 18) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "26781d845dc9",
+"date": "2027-03-12",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "cc93a15fb223",
+"date": "2027-03-12",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "bbf850979f24",
+"date": "2027-03-15",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 20) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "408a4fe39de7",
+"date": "2027-03-15",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "9303d093ff2c",
+"date": "2027-03-15",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 19) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "aebe6cd82225",
+"date": "2027-03-16",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "8496d8569a0f",
+"date": "2027-03-17",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "cb4da18fccc1",
+"date": "2027-03-17",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 17) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "4472b8d9fd77",
+"date": "2027-03-18",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 15) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "fd93dd0bdba7",
+"date": "2027-03-18",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 21) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "18eefda5db55",
+"date": "2027-03-18",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 20) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "3509da864040",
+"date": "2027-03-30",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "5357a175b9e2",
+"date": "2027-03-31",
+"start": "08:00",
+"end": "09:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "420406700716",
+"date": "2027-03-31",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 18) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "fc8d54176407",
+"date": "2027-03-31",
+"start": "11:00",
+"end": "12:20",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "885e4f1ed42f",
+"date": "2027-04-01",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 16) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "e13c7bcc672b",
+"date": "2027-04-01",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 22) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "849a11bd07b4",
+"date": "2027-04-01",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 21) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "bd781c867479",
+"date": "2027-04-02",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 17) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "198c7a755f47",
+"date": "2027-04-02",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 13) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "67bbba9e770e",
+"date": "2027-04-05",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 23) Asynchronous",
+"location": ""
+},
+{
+"id": "66cfa5623189",
+"date": "2027-04-05",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "2373bf4e7134",
+"date": "2027-04-05",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 22) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "4a4de1c8ace4",
+"date": "2027-04-06",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "8ffcd6f5ba87",
+"date": "2027-04-07",
+"start": "08:00",
+"end": "10:50",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 12-13) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "722e6436f502",
+"date": "2027-04-07",
+"start": "11:00",
+"end": "12:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 19) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "2dba9b25ff91",
+"date": "2027-04-08",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 18) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a7b36f7af456",
+"date": "2027-04-08",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 24) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "c0fbab0ce906",
+"date": "2027-04-08",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 23) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "9991ec9cb05d",
+"date": "2027-04-09",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 20) Asynchronous",
+"location": ""
+},
+{
+"id": "f76a4c9e7830",
+"date": "2027-04-09",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 19) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "0db729ee201f",
+"date": "2027-04-09",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "fccb349ef955",
+"date": "2027-04-12",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "927649cb4553",
+"date": "2027-04-12",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 24) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "7b1fbef54ef8",
+"date": "2027-04-13",
+"start": "18:00",
+"end": "19:20",
+"allDay": false,
+"title": "START-UP LAB Extra Live in-person",
+"location": "T-07.01"
+},
+{
+"id": "be5190585be5",
+"date": "2027-04-14",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 15) Asynchronous",
+"location": ""
+},
+{
+"id": "e725b1b2dc02",
+"date": "2027-04-14",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 21) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "ff8abeaaeca2",
+"date": "2027-04-15",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 20) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "ec3c288503a5",
+"date": "2027-04-15",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 25) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "0b29e1583cb3",
+"date": "2027-04-15",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 25) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "ccfae397b384",
+"date": "2027-04-16",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 21) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "acdeb130d4fe",
+"date": "2027-04-16",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 16) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "fd7a9a45c8d7",
+"date": "2027-04-19",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 26) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "46d25cba990a",
+"date": "2027-04-19",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 13) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "dafe8e1ee473",
+"date": "2027-04-21",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 22) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "875d1f2d285f",
+"date": "2027-04-22",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 22) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a613a5ea330d",
+"date": "2027-04-22",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 27) Live in-person",
+"location": "T-09.04A"
+},
+{
+"id": "01221ff2f017",
+"date": "2027-04-22",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 26) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "7eda6904161d",
+"date": "2027-04-23",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 23) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f30c342b706e",
+"date": "2027-04-23",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 17) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "da54e3612cb0",
+"date": "2027-04-26",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "COMMUNICATION SKILLS  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "6bfbb21bb50c",
+"date": "2027-04-28",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 24) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "4c26b0d443b1",
+"date": "2027-04-28",
+"start": "11:00",
+"end": "12:20",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 18) Live in-person",
+"location": "T-06.02"
 }
 ],
-"updated": "2026-11-30T01:20+01:00"
+"updated": "2026-11-30T14:46+01:00"
 }

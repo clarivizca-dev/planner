@@ -1,45 +1,9 @@
 {
-"from": "2026-11-16",
-"to": "2027-04-29",
+"from": "2026-11-17",
+"to": "2027-04-30",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "eda210fddd0e",
-"date": "2026-11-16",
-"start": "10:00",
-"end": "11:20",
-"allDay": false,
-"title": "PROBABILITY & STATISTICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 29) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "82e1980f0634",
-"date": "2026-11-16",
-"start": "11:30",
-"end": "12:50",
-"allDay": false,
-"title": "PROGRAMMING FOR DATA MANAGEMENT & ANALYSIS  (Ses. 23) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "6fa31f6174e6",
-"date": "2026-11-16",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Communication Strategies",
-"location": ""
-},
-{
-"id": "215cf7a36110",
-"date": "2026-11-16",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Session 23: SQL QUIZZ",
-"location": ""
-},
 {
 "id": "226f101e2780",
 "date": "2026-11-17",
@@ -716,6 +680,15 @@
 "location": "T-06.02"
 },
 {
+"id": "9d01463346d0",
+"date": "2027-01-12",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 1-2) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "0408fa842bb1",
 "date": "2027-01-13",
 "start": "08:00",
@@ -795,6 +768,15 @@
 "allDay": false,
 "title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 3) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "b884c6f4230c",
+"date": "2027-01-19",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 3-4) Live in-person",
+"location": "T-08.04"
 },
 {
 "id": "144ef059d156",
@@ -923,6 +905,15 @@
 "location": "T-06.02"
 },
 {
+"id": "42b93e4f6e7b",
+"date": "2027-01-26",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 5-6) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "4698e7e2255d",
 "date": "2027-01-26",
 "start": "18:00",
@@ -1029,6 +1020,15 @@
 "allDay": false,
 "title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 6) Asynchronous",
 "location": ""
+},
+{
+"id": "3024c394738e",
+"date": "2027-02-02",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 7-8) Live in-person",
+"location": "T-08.04"
 },
 {
 "id": "714f3baa2ad4",
@@ -1148,6 +1148,15 @@
 "location": "T-06.02"
 },
 {
+"id": "739e2f56d01f",
+"date": "2027-02-09",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 9-10) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "4ad695f50512",
 "date": "2027-02-09",
 "start": "18:00",
@@ -1256,6 +1265,15 @@
 "location": "T-06.02"
 },
 {
+"id": "90b36dcdec1d",
+"date": "2027-02-16",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 11-12) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "6aea102f88ba",
 "date": "2027-02-16",
 "start": "18:00",
@@ -1344,6 +1362,15 @@
 "allDay": false,
 "title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 13) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "a470ea94c360",
+"date": "2027-02-23",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 13-14) Live in-person",
+"location": "T-08.04"
 },
 {
 "id": "b13139a4aa98",
@@ -1472,6 +1499,15 @@
 "location": ""
 },
 {
+"id": "139762ffb902",
+"date": "2027-03-02",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 15-16) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "ef66842cbe82",
 "date": "2027-03-02",
 "start": "18:00",
@@ -1589,6 +1625,15 @@
 "location": ""
 },
 {
+"id": "134f35a48029",
+"date": "2027-03-09",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 17-18) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "7fdf91aca2ab",
 "date": "2027-03-09",
 "start": "18:00",
@@ -1686,6 +1731,15 @@
 "allDay": false,
 "title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 19) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "a6abc4bbbf30",
+"date": "2027-03-16",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 19-20) Live in-person",
+"location": "T-08.04"
 },
 {
 "id": "aebe6cd82225",
@@ -1850,6 +1904,15 @@
 "location": "T-06.02"
 },
 {
+"id": "99bc7252fd6f",
+"date": "2027-04-06",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 21-22) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "4a4de1c8ace4",
 "date": "2027-04-06",
 "start": "18:00",
@@ -1949,6 +2012,15 @@
 "location": "T-06.02"
 },
 {
+"id": "f160c86b45c4",
+"date": "2027-04-13",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 23-24) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "7b1fbef54ef8",
 "date": "2027-04-13",
 "start": "18:00",
@@ -2039,6 +2111,15 @@
 "location": "T-06.02"
 },
 {
+"id": "fb1ce49f0002",
+"date": "2027-04-20",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 25-26) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "dafe8e1ee473",
 "date": "2027-04-21",
 "start": "09:30",
@@ -2102,6 +2183,15 @@
 "location": "T-06.02"
 },
 {
+"id": "81d9ec9a97b4",
+"date": "2027-04-27",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 27-28) Live in-person",
+"location": "T-08.04"
+},
+{
 "id": "6bfbb21bb50c",
 "date": "2027-04-28",
 "start": "09:30",
@@ -2118,7 +2208,34 @@
 "allDay": false,
 "title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 18) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "f658c93d2d3f",
+"date": "2027-04-29",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 23) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a99b661da1f7",
+"date": "2027-04-29",
+"start": "10:30",
+"end": "11:50",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 28) Live in-person",
+"location": "T-12.02"
+},
+{
+"id": "ce0cc0ed8aea",
+"date": "2027-04-29",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 27) Live in-person",
+"location": "T-06.02"
 }
 ],
-"updated": "2026-11-30T14:46+01:00"
+"updated": "2026-12-01T06:48+01:00"
 }

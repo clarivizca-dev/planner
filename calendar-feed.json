@@ -1,45 +1,9 @@
 {
-"from": "2026-11-17",
-"to": "2027-04-30",
+"from": "2026-11-18",
+"to": "2027-05-01",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "226f101e2780",
-"date": "2026-11-17",
-"start": "09:30",
-"end": "10:50",
-"allDay": false,
-"title": "MARKETING MANAGEMENT  (Ses. 16) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "50b7fb6d8ee6",
-"date": "2026-11-17",
-"start": "11:00",
-"end": "13:50",
-"allDay": false,
-"title": "BUILDING POWERFUL RELATIONSHIPS  (Ses. 19-20) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "1fa96550d891",
-"date": "2026-11-17",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Ch 17 Quiz",
-"location": ""
-},
-{
-"id": "921de97c1c73",
-"date": "2026-11-17",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Ch 17 Warm up",
-"location": ""
-},
 {
 "id": "9ddcb64a7598",
 "date": "2026-11-18",
@@ -428,15 +392,6 @@
 "location": "T-06.02"
 },
 {
-"id": "05ac57ff96aa",
-"date": "2026-12-02",
-"start": "10:30",
-"end": "10:30",
-"allDay": false,
-"title": "Project 4th Submission: FINAL WRITTEN REPORT",
-"location": ""
-},
-{
 "id": "890e7ad52695",
 "date": "2026-12-02",
 "start": "10:30",
@@ -470,6 +425,15 @@
 "end": "23:59",
 "allDay": false,
 "title": "Give feedback to yourself and group members - Self & Peer Assessment of Individual Contribution to Final Team Project",
+"location": ""
+},
+{
+"id": "f29d1f841b11",
+"date": "2026-12-02",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Project 4th Submission: FINAL WRITTEN REPORT",
 "location": ""
 },
 {
@@ -2235,7 +2199,16 @@
 "allDay": false,
 "title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 27) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "11347c02c12b",
+"date": "2027-04-30",
+"start": "11:30",
+"end": "14:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 14-15) Live online",
+"location": "Live online"
 }
 ],
-"updated": "2026-12-01T06:48+01:00"
+"updated": "2026-12-02T03:39+01:00"
 }

@@ -1,63 +1,9 @@
 {
-"from": "2026-11-18",
-"to": "2027-05-01",
+"from": "2026-11-19",
+"to": "2027-05-02",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "9ddcb64a7598",
-"date": "2026-11-18",
-"start": "09:00",
-"end": "10:20",
-"allDay": false,
-"title": "ALGORITHMS & DATA STRUCTURES  (Ses. 25) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "cc97e8adc2ae",
-"date": "2026-11-18",
-"start": "10:30",
-"end": "10:30",
-"allDay": false,
-"title": "LAB 12 Submission",
-"location": ""
-},
-{
-"id": "d1b7f52c2169",
-"date": "2026-11-18",
-"start": "10:30",
-"end": "11:50",
-"allDay": false,
-"title": "PROGRAMMING FOR DATA MANAGEMENT & ANALYSIS  (Ses. 24) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "ab52ef659c5d",
-"date": "2026-11-18",
-"start": "12:00",
-"end": "13:20",
-"allDay": false,
-"title": "MATHEMATICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 24) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "a46d2630fb58",
-"date": "2026-11-18",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Bonus Point Opportunity #2 - Monitoring Tool (not mandatory)",
-"location": ""
-},
-{
-"id": "19832c9dd504",
-"date": "2026-11-18",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Bonus Point Opportunity #3 - Interview (not mandatory)",
-"location": ""
-},
 {
 "id": "98398af305ce",
 "date": "2026-11-19",
@@ -392,15 +338,6 @@
 "location": "T-06.02"
 },
 {
-"id": "890e7ad52695",
-"date": "2026-12-02",
-"start": "10:30",
-"end": "10:30",
-"allDay": false,
-"title": "Project 4th submission. Final Code directory",
-"location": ""
-},
-{
 "id": "bfdf55043020",
 "date": "2026-12-02",
 "start": "11:30",
@@ -428,12 +365,30 @@
 "location": ""
 },
 {
+"id": "c984761e4a65",
+"date": "2026-12-02",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Memo 4",
+"location": ""
+},
+{
 "id": "f29d1f841b11",
 "date": "2026-12-02",
 "start": "23:59",
 "end": "23:59",
 "allDay": false,
 "title": "Project 4th Submission: FINAL WRITTEN REPORT",
+"location": ""
+},
+{
+"id": "f1d1eb536dd6",
+"date": "2026-12-02",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Project 4th submission. Final Code directory",
 "location": ""
 },
 {
@@ -560,6 +515,15 @@
 "end": "23:59",
 "allDay": false,
 "title": "Give feedback to yourself and group members - Marketing Management  Course Peer Evaluation",
+"location": ""
+},
+{
+"id": "a3361a92fc57",
+"date": "2026-12-11",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Inner Product, Orthogonality, and Least Squares Problem Session",
 "location": ""
 },
 {
@@ -2210,5 +2174,5 @@
 "location": "Live online"
 }
 ],
-"updated": "2026-12-02T03:39+01:00"
+"updated": "2026-12-03T03:24+01:00"
 }

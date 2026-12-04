@@ -1,54 +1,9 @@
 {
-"from": "2026-11-19",
-"to": "2027-05-02",
+"from": "2026-11-20",
+"to": "2027-05-03",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "98398af305ce",
-"date": "2026-11-19",
-"start": "00:00",
-"end": "23:59",
-"allDay": false,
-"title": "BUILDING POWERFUL RELATIONSHIPS  (Ses. 21) Asynchronous",
-"location": ""
-},
-{
-"id": "dc57eec839ed",
-"date": "2026-11-19",
-"start": "10:00",
-"end": "11:20",
-"allDay": false,
-"title": "TECHNOLOGY WITH IMPACT  (Ses. 12) Live in-person",
-"location": "T-03.01"
-},
-{
-"id": "2414ce4ed289",
-"date": "2026-11-19",
-"start": "11:30",
-"end": "12:50",
-"allDay": false,
-"title": "ALGORITHMS & DATA STRUCTURES  (Ses. 26) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "c3de795a34a2",
-"date": "2026-11-19",
-"start": "13:00",
-"end": "13:00",
-"allDay": false,
-"title": "Project 1st submission",
-"location": ""
-},
-{
-"id": "de7468b5ae45",
-"date": "2026-11-19",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Final Presentation Map and Script",
-"location": ""
-},
 {
 "id": "93cd13869933",
 "date": "2026-11-20",
@@ -293,15 +248,6 @@
 "location": ""
 },
 {
-"id": "d0269026a595",
-"date": "2026-11-30",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Group Final Project: Python, Data Analysis and Applications",
-"location": ""
-},
-{
 "id": "5dc08bd3b243",
 "date": "2026-12-01",
 "start": "23:59",
@@ -356,15 +302,6 @@
 "location": "T-06.02"
 },
 {
-"id": "db3b58f0a495",
-"date": "2026-12-02",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Give feedback to yourself and group members - Self & Peer Assessment of Individual Contribution to Final Team Project",
-"location": ""
-},
-{
 "id": "c984761e4a65",
 "date": "2026-12-02",
 "start": "23:59",
@@ -392,15 +329,6 @@
 "location": ""
 },
 {
-"id": "a9c1cd09e373",
-"date": "2026-12-02",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Self & Peer Assessment of Individual Contribution to Final Team Project (mandatory)",
-"location": ""
-},
-{
 "id": "01baa7afbe0a",
 "date": "2026-12-03",
 "start": "08:00",
@@ -417,6 +345,24 @@
 "allDay": false,
 "title": "MARKETING MANAGEMENT  (Ses. 18-19) Live in-person",
 "location": "T-08.01"
+},
+{
+"id": "ade1444792c7",
+"date": "2026-12-03",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Give feedback to yourself and group members - Self & Peer Assessment of Individual Contribution to Final Team Project",
+"location": ""
+},
+{
+"id": "1763648cae4b",
+"date": "2026-12-03",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Self & Peer Assessment of Individual Contribution to Final Team Project (mandatory)",
+"location": ""
 },
 {
 "id": "86c0c254d732",
@@ -2102,15 +2048,6 @@
 "location": "T-06.02"
 },
 {
-"id": "da54e3612cb0",
-"date": "2027-04-26",
-"start": "10:30",
-"end": "11:50",
-"allDay": false,
-"title": "COMMUNICATION SKILLS  (Ses. 14) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "81d9ec9a97b4",
 "date": "2027-04-27",
 "start": "08:45",
@@ -2174,5 +2111,5 @@
 "location": "Live online"
 }
 ],
-"updated": "2026-12-03T03:24+01:00"
+"updated": "2026-12-04T05:21+01:00"
 }

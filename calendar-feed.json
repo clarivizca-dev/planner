@@ -1,6 +1,6 @@
 {
-"from": "2026-11-21",
-"to": "2027-05-04",
+"from": "2026-11-22",
+"to": "2027-05-05",
 "sources": 1,
 "errors": [],
 "items": [
@@ -2109,7 +2109,16 @@
 "allDay": false,
 "title": "COMMUNICATION SKILLS  (Ses. 15) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "a58148fac019",
+"date": "2027-05-04",
+"start": "09:30",
+"end": "10:50",
+"allDay": false,
+"title": "CAPITAL MARKETS  (Ses. 25) Live in-person",
+"location": "T-06.02"
 }
 ],
-"updated": "2026-12-05T19:02+01:00"
+"updated": "2026-12-06T01:08+01:00"
 }

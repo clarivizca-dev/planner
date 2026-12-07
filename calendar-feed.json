@@ -203,6 +203,15 @@
 "location": ""
 },
 {
+"id": "3f5edd10a026",
+"date": "2026-12-01",
+"start": "13:14",
+"end": "13:14",
+"allDay": false,
+"title": "Final Presentation",
+"location": ""
+},
+{
 "id": "5dc08bd3b243",
 "date": "2026-12-01",
 "start": "23:59",
@@ -2129,5 +2138,5 @@
 "location": ""
 }
 ],
-"updated": "2026-12-07T01:17+01:00"
+"updated": "2026-12-07T14:33+01:00"
 }

@@ -1,6 +1,6 @@
 {
-"from": "2026-11-22",
-"to": "2027-05-05",
+"from": "2026-11-23",
+"to": "2027-05-06",
 "sources": 1,
 "errors": [],
 "items": [
@@ -2118,7 +2118,16 @@
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 25) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "d695eca63d6a",
+"date": "2027-05-05",
+"start": "00:00",
+"end": "23:59",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 29) Asynchronous",
+"location": ""
 }
 ],
-"updated": "2026-12-06T01:08+01:00"
+"updated": "2026-12-07T01:17+01:00"
 }

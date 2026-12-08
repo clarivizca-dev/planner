@@ -113,15 +113,6 @@
 "location": "T-06.02"
 },
 {
-"id": "8ab0513b600d",
-"date": "2026-11-26",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Final Exam (40%)",
-"location": ""
-},
-{
 "id": "6eaa793b41e8",
 "date": "2026-11-26",
 "start": "23:59",
@@ -203,12 +194,12 @@
 "location": ""
 },
 {
-"id": "5dc08bd3b243",
+"id": "73b629a6d424",
 "date": "2026-12-01",
 "start": "23:59",
 "end": "23:59",
 "allDay": false,
-"title": "Final Presentation (25%)",
+"title": "Final Presentation",
 "location": ""
 },
 {
@@ -2147,5 +2138,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-08T05:25+01:00"
+"updated": "2026-12-08T19:32+01:00"
 }

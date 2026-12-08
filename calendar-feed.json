@@ -1,18 +1,9 @@
 {
-"from": "2026-11-23",
-"to": "2027-05-06",
+"from": "2026-11-24",
+"to": "2027-05-07",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "550b30e27469",
-"date": "2026-11-23",
-"start": "10:00",
-"end": "11:20",
-"allDay": false,
-"title": "PROBABILITY & STATISTICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 31) Live in-person",
-"location": "T-06.02"
-},
 {
 "id": "3e62155cd93e",
 "date": "2026-11-24",
@@ -2136,7 +2127,25 @@
 "allDay": false,
 "title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 29) Asynchronous",
 "location": ""
+},
+{
+"id": "94c7a9106da2",
+"date": "2027-05-06",
+"start": "09:00",
+"end": "10:20",
+"allDay": false,
+"title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 24) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f8324f594b38",
+"date": "2027-05-06",
+"start": "10:30",
+"end": "13:20",
+"allDay": false,
+"title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 28-29) Live in-person",
+"location": "T-06.02"
 }
 ],
-"updated": "2026-12-07T14:33+01:00"
+"updated": "2026-12-08T05:25+01:00"
 }

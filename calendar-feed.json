@@ -1,54 +1,9 @@
 {
-"from": "2026-11-24",
-"to": "2027-05-07",
+"from": "2026-11-25",
+"to": "2027-05-08",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "3e62155cd93e",
-"date": "2026-11-24",
-"start": "09:30",
-"end": "10:50",
-"allDay": false,
-"title": "MARKETING MANAGEMENT  (Ses. 17) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "c11a3cfb97c4",
-"date": "2026-11-24",
-"start": "11:00",
-"end": "13:50",
-"allDay": false,
-"title": "BUILDING POWERFUL RELATIONSHIPS  (Ses. 22-23) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "0cf0bc4e48c0",
-"date": "2026-11-24",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Ch 20 Quiz",
-"location": ""
-},
-{
-"id": "b85b1bd4fbae",
-"date": "2026-11-24",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Ch 20 Warm up",
-"location": ""
-},
-{
-"id": "019a08ea5964",
-"date": "2026-11-24",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Rehearsal Video Final Project",
-"location": ""
-},
 {
 "id": "3e7e74f66a73",
 "date": "2026-11-25",
@@ -401,15 +356,6 @@
 "location": ""
 },
 {
-"id": "8b81dba54161",
-"date": "2026-12-09",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Session 24 assignment",
-"location": ""
-},
-{
 "id": "be8a19fb4f42",
 "date": "2026-12-10",
 "start": "11:30",
@@ -437,12 +383,21 @@
 "location": ""
 },
 {
-"id": "a3361a92fc57",
-"date": "2026-12-11",
+"id": "18ad44df1408",
+"date": "2026-12-13",
 "start": "23:59",
 "end": "23:59",
 "allDay": false,
 "title": "Inner Product, Orthogonality, and Least Squares Problem Session",
+"location": ""
+},
+{
+"id": "7e32bdf9cee7",
+"date": "2026-12-13",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Session 24 assignment",
 "location": ""
 },
 {
@@ -2136,7 +2091,16 @@
 "allDay": false,
 "title": "ADVANCED DATA STRUCTURES AND STORAGE  (Ses. 28-29) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "0e0105d18510",
+"date": "2027-05-07",
+"start": "10:30",
+"end": "13:20",
+"allDay": false,
+"title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 19-20) Live in-person",
+"location": "T-06.02"
 }
 ],
-"updated": "2026-12-08T19:32+01:00"
+"updated": "2026-12-09T06:50+01:00"
 }

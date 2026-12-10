@@ -1,45 +1,9 @@
 {
-"from": "2026-11-25",
-"to": "2027-05-08",
+"from": "2026-11-26",
+"to": "2027-05-09",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "3e7e74f66a73",
-"date": "2026-11-25",
-"start": "09:00",
-"end": "10:20",
-"allDay": false,
-"title": "ALGORITHMS & DATA STRUCTURES  (Ses. 27) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "7bc89dc81fe7",
-"date": "2026-11-25",
-"start": "10:30",
-"end": "11:50",
-"allDay": false,
-"title": "PROGRAMMING FOR DATA MANAGEMENT & ANALYSIS  (Ses. 26) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "b2cb7e4805ed",
-"date": "2026-11-25",
-"start": "11:00",
-"end": "11:00",
-"allDay": false,
-"title": "Project 2nd submission",
-"location": ""
-},
-{
-"id": "a3386e470264",
-"date": "2026-11-25",
-"start": "12:00",
-"end": "13:20",
-"allDay": false,
-"title": "MATHEMATICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 26) Live in-person",
-"location": "T-06.02"
-},
 {
 "id": "db2cbeb4a01e",
 "date": "2026-11-26",
@@ -2111,5 +2075,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-09T22:06+01:00"
+"updated": "2026-12-10T10:42+01:00"
 }

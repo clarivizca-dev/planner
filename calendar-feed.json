@@ -1,36 +1,9 @@
 {
-"from": "2026-11-28",
-"to": "2027-05-11",
+"from": "2026-11-29",
+"to": "2027-05-12",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "73490e47d0e4",
-"date": "2026-11-28",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Project 3rd submission. Code Directory",
-"location": ""
-},
-{
-"id": "9995f3f0d866",
-"date": "2026-11-28",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Project 3rd submission. UX tests recordings",
-"location": ""
-},
-{
-"id": "4146403e2467",
-"date": "2026-11-28",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Project 3rd submission. UX tests report and Retrospective",
-"location": ""
-},
 {
 "id": "89c2bbd374dc",
 "date": "2026-11-29",
@@ -2019,7 +1992,16 @@
 "allDay": false,
 "title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 19-20) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "d97fe42e7a18",
+"date": "2027-05-11",
+"start": "08:45",
+"end": "11:35",
+"allDay": false,
+"title": "ENTREPRENEURIAL MINDSET AND PRACTICE  (Ses. 29-30) Live in-person",
+"location": "T-08.02"
 }
 ],
-"updated": "2026-12-12T00:35+01:00"
+"updated": "2026-12-13T06:58+01:00"
 }

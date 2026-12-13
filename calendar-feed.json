@@ -212,15 +212,6 @@
 "location": "T-19.01"
 },
 {
-"id": "21cdbcc5378b",
-"date": "2026-12-09",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Final peer evaluation - NEW CORRECT ONE - This is for well being study not for the course grading",
-"location": ""
-},
-{
 "id": "aa4201c55521",
 "date": "2026-12-09",
 "start": "23:59",
@@ -2003,5 +1994,5 @@
 "location": "T-08.02"
 }
 ],
-"updated": "2026-12-13T06:58+01:00"
+"updated": "2026-12-13T22:42+01:00"
 }

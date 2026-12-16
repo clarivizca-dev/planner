@@ -1,36 +1,9 @@
 {
-"from": "2026-12-01",
-"to": "2027-05-14",
+"from": "2026-12-02",
+"to": "2027-05-15",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "3f5edd10a026",
-"date": "2026-12-01",
-"start": "13:14",
-"end": "13:14",
-"allDay": false,
-"title": "Final Presentation",
-"location": ""
-},
-{
-"id": "73b629a6d424",
-"date": "2026-12-01",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Final Presentation",
-"location": ""
-},
-{
-"id": "69b414fc0006",
-"date": "2026-12-01",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Group work PDF",
-"location": ""
-},
 {
 "id": "f3f35d286770",
 "date": "2026-12-02",
@@ -275,6 +248,33 @@
 "location": "T-18.01|T-18.03"
 },
 {
+"id": "a83f153abd24",
+"date": "2026-12-16",
+"start": "14:54",
+"end": "14:54",
+"allDay": false,
+"title": "TEDx Topic Presentation",
+"location": ""
+},
+{
+"id": "b7c8093eb1fb",
+"date": "2026-12-16",
+"start": "15:14",
+"end": "15:14",
+"allDay": false,
+"title": "Final Presentation",
+"location": ""
+},
+{
+"id": "be4d0f180fb4",
+"date": "2026-12-16",
+"start": "15:49",
+"end": "15:49",
+"allDay": false,
+"title": "Class Participation",
+"location": ""
+},
+{
 "id": "2976dd282b8a",
 "date": "2026-12-17",
 "start": "09:30",
@@ -282,15 +282,6 @@
 "allDay": false,
 "title": "MARKETING MANAGEMENT  (Ses. 20) Live in-person",
 "location": "IE TOWER"
-},
-{
-"id": "7f548e735944",
-"date": "2026-12-17",
-"start": "12:30",
-"end": "12:30",
-"allDay": false,
-"title": "Marketing Management – 17 December – Type A – Final Version",
-"location": ""
 },
 {
 "id": "04a9d610e0bd",
@@ -1983,7 +1974,16 @@
 "allDay": false,
 "title": "FINANCIAL REPORTING & ANALYSIS  (Ses. 25) Live in-person",
 "location": "T-06.02"
+},
+{
+"id": "c4a952bc944a",
+"date": "2027-05-14",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "RESEARCH & ACADEMIC WRITING SKILLS  (Ses. 30) Live in-person",
+"location": "T-06.02"
 }
 ],
-"updated": "2026-12-15T13:01+01:00"
+"updated": "2026-12-16T06:58+01:00"
 }

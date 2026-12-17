@@ -1,72 +1,9 @@
 {
-"from": "2026-12-02",
-"to": "2027-05-15",
+"from": "2026-12-03",
+"to": "2027-05-16",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "f3f35d286770",
-"date": "2026-12-02",
-"start": "09:00",
-"end": "10:20",
-"allDay": false,
-"title": "ALGORITHMS & DATA STRUCTURES  (Ses. 29) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "6800917f8b0c",
-"date": "2026-12-02",
-"start": "10:30",
-"end": "11:50",
-"allDay": false,
-"title": "PROGRAMMING FOR DATA MANAGEMENT & ANALYSIS  (Ses. 28) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "bfdf55043020",
-"date": "2026-12-02",
-"start": "11:30",
-"end": "11:30",
-"allDay": false,
-"title": "Group Work Performance / Delivery",
-"location": ""
-},
-{
-"id": "1b3241f02d34",
-"date": "2026-12-02",
-"start": "12:00",
-"end": "13:20",
-"allDay": false,
-"title": "MATHEMATICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 28) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "c984761e4a65",
-"date": "2026-12-02",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Memo 4",
-"location": ""
-},
-{
-"id": "f29d1f841b11",
-"date": "2026-12-02",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Project 4th Submission: FINAL WRITTEN REPORT",
-"location": ""
-},
-{
-"id": "f1d1eb536dd6",
-"date": "2026-12-02",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Project 4th submission. Final Code directory",
-"location": ""
-},
 {
 "id": "01baa7afbe0a",
 "date": "2026-12-03",
@@ -272,6 +209,15 @@
 "end": "15:49",
 "allDay": false,
 "title": "Class Participation",
+"location": ""
+},
+{
+"id": "75a97cb39f8a",
+"date": "2026-12-16",
+"start": "23:59",
+"end": "23:59",
+"allDay": false,
+"title": "Final exam",
 "location": ""
 },
 {
@@ -1985,5 +1931,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-16T06:58+01:00"
+"updated": "2026-12-17T01:08+01:00"
 }

@@ -1,36 +1,9 @@
 {
-"from": "2026-12-04",
-"to": "2027-05-17",
+"from": "2026-12-05",
+"to": "2027-05-18",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "86c0c254d732",
-"date": "2026-12-04",
-"start": "08:30",
-"end": "09:50",
-"allDay": false,
-"title": "PROGRAMMING FOR DATA MANAGEMENT & ANALYSIS  (Ses. 29) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "df3f23beb2e3",
-"date": "2026-12-04",
-"start": "10:00",
-"end": "11:20",
-"allDay": false,
-"title": "MATHEMATICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 29) Live in-person",
-"location": "T-06.02"
-},
-{
-"id": "9ea12df929d0",
-"date": "2026-12-04",
-"start": "11:30",
-"end": "12:50",
-"allDay": false,
-"title": "PROBABILITY & STATISTICS FOR DATA MANAGEMENT AND ANALYSIS  (Ses. 33) Live in-person",
-"location": "T-06.02"
-},
 {
 "id": "d61d6d7d3e1a",
 "date": "2026-12-06",
@@ -1931,5 +1904,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-18T01:38+01:00"
+"updated": "2026-12-19T06:17+01:00"
 }

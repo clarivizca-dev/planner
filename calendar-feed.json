@@ -203,15 +203,6 @@
 "location": "T-15.03"
 },
 {
-"id": "7b6e8beb2974",
-"date": "2026-12-19",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Application Process for the Startup Lab",
-"location": ""
-},
-{
 "id": "564beca1a57a",
 "date": "2026-12-19",
 "start": "23:59",
@@ -227,6 +218,15 @@
 "end": "23:59",
 "allDay": false,
 "title": "Reflect on the activity - Marketing Management  Course Peer Evaluation",
+"location": ""
+},
+{
+"id": "24f4bc289e29",
+"date": "2027-01-05",
+"start": "06:59",
+"end": "06:59",
+"allDay": false,
+"title": "Application Process for the Startup Lab",
 "location": ""
 },
 {
@@ -1895,5 +1895,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-21T01:24+01:00"
+"updated": "2026-12-21T11:40+01:00"
 }

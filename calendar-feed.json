@@ -212,6 +212,15 @@
 "location": ""
 },
 {
+"id": "1006d1671166",
+"date": "2026-12-23",
+"start": "11:00",
+"end": "11:00",
+"allDay": false,
+"title": "Final Part 2 Written [Total Pts: 100 Score]",
+"location": ""
+},
+{
 "id": "24f4bc289e29",
 "date": "2027-01-05",
 "start": "06:59",
@@ -1895,5 +1904,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-23T11:08+01:00"
+"updated": "2026-12-23T20:01+01:00"
 }

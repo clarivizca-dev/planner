@@ -248,21 +248,21 @@
 "location": "T-08.04"
 },
 {
-"id": "0408fa842bb1",
-"date": "2027-01-13",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 1) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "c37f056c65b9",
 "date": "2027-01-13",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 1) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "e5412532c13d",
+"date": "2027-01-13",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 1) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -347,21 +347,21 @@
 "location": "T-07.01"
 },
 {
-"id": "d54fb0b6face",
-"date": "2027-01-20",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 2) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "61d7be4f6b14",
 "date": "2027-01-20",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 2) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "2585fce1abe5",
+"date": "2027-01-20",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 2) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -482,15 +482,6 @@
 "location": "T-07.01"
 },
 {
-"id": "335489bfc595",
-"date": "2027-01-27",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 3) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "c415ae7bbba3",
 "date": "2027-01-27",
 "start": "09:30",
@@ -506,6 +497,15 @@
 "end": "12:20",
 "allDay": false,
 "title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 3) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "88559290861d",
+"date": "2027-01-27",
+"start": "12:30",
+"end": "13:50",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 3) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -599,21 +599,21 @@
 "location": "T-07.01"
 },
 {
-"id": "01502f548b28",
-"date": "2027-02-03",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 4) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "77e672d3a234",
 "date": "2027-02-03",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 5) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "9334a14efa5e",
+"date": "2027-02-03",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 4) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -725,21 +725,21 @@
 "location": "T-07.01"
 },
 {
-"id": "a5e088d099e9",
-"date": "2027-02-10",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 5) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "edfb1e12af0c",
 "date": "2027-02-10",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 8) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "365f38fe53c8",
+"date": "2027-02-10",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 5) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -842,21 +842,21 @@
 "location": "T-07.01"
 },
 {
-"id": "3f5d2970da78",
-"date": "2027-02-17",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 6) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "b5f840cb345c",
 "date": "2027-02-17",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 10) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f6d19590405b",
+"date": "2027-02-17",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 6) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -950,21 +950,21 @@
 "location": ""
 },
 {
-"id": "3fd77a6ab7d9",
-"date": "2027-02-24",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 7) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "80c137ca4ce8",
 "date": "2027-02-24",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 11) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "9bd2018a23b0",
+"date": "2027-02-24",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 7) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -1076,21 +1076,21 @@
 "location": "T-07.01"
 },
 {
-"id": "88993e050548",
-"date": "2027-03-03",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 8) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "b6b82ef07d41",
 "date": "2027-03-03",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 14) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "321683c79554",
+"date": "2027-03-03",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 8) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -1202,21 +1202,21 @@
 "location": "T-07.01"
 },
 {
-"id": "42b0cbcacee7",
-"date": "2027-03-10",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 9) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "6e13cf39eda6",
 "date": "2027-03-10",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 16) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "22b689171b27",
+"date": "2027-03-10",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 9) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -1310,21 +1310,21 @@
 "location": "T-07.01"
 },
 {
-"id": "8496d8569a0f",
-"date": "2027-03-17",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 10) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "cb4da18fccc1",
 "date": "2027-03-17",
 "start": "09:30",
 "end": "10:50",
 "allDay": false,
 "title": "CAPITAL MARKETS  (Ses. 17) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "f0152fdbc1f4",
+"date": "2027-03-17",
+"start": "12:00",
+"end": "13:20",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 10) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -1364,15 +1364,6 @@
 "location": "T-07.01"
 },
 {
-"id": "5357a175b9e2",
-"date": "2027-03-31",
-"start": "08:00",
-"end": "09:20",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 11) Live in-person",
-"location": "T-06.02"
-},
-{
 "id": "420406700716",
 "date": "2027-03-31",
 "start": "09:30",
@@ -1388,6 +1379,15 @@
 "end": "12:20",
 "allDay": false,
 "title": "BUSINESS-DRIVEN INFORMATION TECHNOLOGIES  (Ses. 12) Live in-person",
+"location": "T-06.02"
+},
+{
+"id": "a87d33c1cfce",
+"date": "2027-03-31",
+"start": "12:30",
+"end": "13:50",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 11) Live in-person",
 "location": "T-06.02"
 },
 {
@@ -1479,15 +1479,6 @@
 "allDay": false,
 "title": "START-UP LAB Extra Live in-person",
 "location": "T-07.01"
-},
-{
-"id": "8ffcd6f5ba87",
-"date": "2027-04-07",
-"start": "08:00",
-"end": "10:50",
-"allDay": false,
-"title": "MARKETING IN ACTION  (Ses. 12-13) Live in-person",
-"location": "T-06.02"
 },
 {
 "id": "722e6436f502",
@@ -1733,6 +1724,15 @@
 "location": "T-06.02"
 },
 {
+"id": "f49eca8dac24",
+"date": "2027-04-26",
+"start": "09:00",
+"end": "11:50",
+"allDay": false,
+"title": "MARKETING IN ACTION  (Ses. 12-13) Live in-person",
+"location": "T-06.02"
+},
+{
 "id": "81d9ec9a97b4",
 "date": "2027-04-27",
 "start": "08:45",
@@ -1895,5 +1895,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-23T02:25+01:00"
+"updated": "2026-12-23T11:08+01:00"
 }

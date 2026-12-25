@@ -1,18 +1,9 @@
 {
-"from": "2026-12-10",
-"to": "2027-05-23",
+"from": "2026-12-11",
+"to": "2027-05-24",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "be8a19fb4f42",
-"date": "2026-12-10",
-"start": "11:30",
-"end": "12:50",
-"allDay": false,
-"title": "ALGORITHMS & DATA STRUCTURES  (Ses. 30) Live in-person",
-"location": "T-06.02"
-},
 {
 "id": "bd175215acf7",
 "date": "2026-12-11",
@@ -1877,5 +1868,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-24T02:29+01:00"
+"updated": "2026-12-25T02:21+01:00"
 }

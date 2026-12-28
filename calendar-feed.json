@@ -1,27 +1,9 @@
 {
-"from": "2026-12-12",
-"to": "2027-05-25",
+"from": "2026-12-14",
+"to": "2027-05-27",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "18ad44df1408",
-"date": "2026-12-13",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Inner Product, Orthogonality, and Least Squares Problem Session",
-"location": ""
-},
-{
-"id": "7e32bdf9cee7",
-"date": "2026-12-13",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Session 24 assignment",
-"location": ""
-},
 {
 "id": "6f70f0d02077",
 "date": "2026-12-15",
@@ -1850,5 +1832,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-26T02:12+01:00"
+"updated": "2026-12-28T12:37+01:00"
 }

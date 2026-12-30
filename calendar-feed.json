@@ -1,54 +1,9 @@
 {
-"from": "2026-12-16",
-"to": "2027-05-29",
+"from": "2026-12-17",
+"to": "2027-05-30",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "97c1a781d980",
-"date": "2026-12-16",
-"start": "10:30",
-"end": "11:50",
-"allDay": false,
-"title": "PROGRAMMING FOR DATA MANAGEMENT & ANALYSIS  (Ses. 30) Live in-person",
-"location": "T-18.01|T-18.03"
-},
-{
-"id": "a83f153abd24",
-"date": "2026-12-16",
-"start": "14:54",
-"end": "14:54",
-"allDay": false,
-"title": "TEDx Topic Presentation",
-"location": ""
-},
-{
-"id": "b7c8093eb1fb",
-"date": "2026-12-16",
-"start": "15:14",
-"end": "15:14",
-"allDay": false,
-"title": "Final Presentation",
-"location": ""
-},
-{
-"id": "be4d0f180fb4",
-"date": "2026-12-16",
-"start": "15:49",
-"end": "15:49",
-"allDay": false,
-"title": "Class Participation",
-"location": ""
-},
-{
-"id": "75a97cb39f8a",
-"date": "2026-12-16",
-"start": "23:59",
-"end": "23:59",
-"allDay": false,
-"title": "Final exam",
-"location": ""
-},
 {
 "id": "2976dd282b8a",
 "date": "2026-12-17",
@@ -1823,5 +1778,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-30T00:41+01:00"
+"updated": "2026-12-31T00:39+01:00"
 }

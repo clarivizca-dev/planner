@@ -1,54 +1,9 @@
 {
-"from": "2026-12-17",
-"to": "2027-05-30",
+"from": "2026-12-18",
+"to": "2027-05-31",
 "sources": 1,
 "errors": [],
 "items": [
-{
-"id": "2976dd282b8a",
-"date": "2026-12-17",
-"start": "09:30",
-"end": "10:50",
-"allDay": false,
-"title": "MARKETING MANAGEMENT  (Ses. 20) Live in-person",
-"location": "IE TOWER"
-},
-{
-"id": "7f548e735944",
-"date": "2026-12-17",
-"start": "12:30",
-"end": "12:30",
-"allDay": false,
-"title": "Marketing Management – 17 December – Type A – Final Version",
-"location": ""
-},
-{
-"id": "256eba93cae3",
-"date": "2026-12-17",
-"start": "12:30",
-"end": "12:30",
-"allDay": false,
-"title": "Marketing Management – 17 December – Type B – Final Version",
-"location": ""
-},
-{
-"id": "e6792189d71b",
-"date": "2026-12-17",
-"start": "12:30",
-"end": "12:30",
-"allDay": false,
-"title": "Marketing Management – 17 December – Type C – Final Version",
-"location": ""
-},
-{
-"id": "5ed4a1ca58d9",
-"date": "2026-12-17",
-"start": "12:30",
-"end": "12:30",
-"allDay": false,
-"title": "Marketing Management – 17 December – Type D – Final Version",
-"location": ""
-},
 {
 "id": "04a9d610e0bd",
 "date": "2026-12-18",
@@ -92,6 +47,15 @@
 "end": "11:00",
 "allDay": false,
 "title": "Final Part 2 Written [Total Pts: 100 Score]",
+"location": ""
+},
+{
+"id": "1e98204f58f5",
+"date": "2027-01-01",
+"start": "18:46",
+"end": "18:46",
+"allDay": false,
+"title": "Class Participation",
 "location": ""
 },
 {
@@ -1778,5 +1742,5 @@
 "location": "T-06.02"
 }
 ],
-"updated": "2026-12-31T00:39+01:00"
+"updated": "2027-01-01T00:38+01:00"
 }
